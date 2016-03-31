@@ -12,4 +12,12 @@ Es un sistema ideado para que mediante el alfabeto latino se pueda leer el chino
 
 ---------------------------------------------------------------------------------------
 ***DATO IMPORTANTE***Cada caracter chino se lee mediante una sílaba, y ésta, a su vez, está formada por:
-<u>Inicial (consonante o vocal) + Final (vocal) + Entonación</u>
+<u>Inicial</u> (consonante o vocal) + <u>Final</u> (vocal) + <u>Entonación</u>
+
+
+
+
+
+
+------------------------------------------------
+**Esta es mi práctica 2 de LMWeb 2016.**
